@@ -74,7 +74,7 @@ export function HeroSection() {
         {/* Wraps the flip-board title and mute button so they can share audio state. */}
         <SplitFlapAudioProvider>
           <div className="relative">
-            <SplitFlapText text="BUILDIT" speed={80} />
+            <SplitFlapText text="CAMPUSFIX" speed={80} />
             <div className="mt-4">
               <SplitFlapMuteToggle />
             </div>
@@ -83,13 +83,16 @@ export function HeroSection() {
 
         {/* Tagline — change this to match your project. */}
         <h2 className="font-[var(--font-bebas)] text-muted-foreground/60 text-[clamp(1rem,3vw,2rem)] mt-4 tracking-wide">
-          BUILD SKILLS. BUILD PROJECTS. BUILD PROOF.
+          AI-POWERED CAMPUS ISSUE INTELLIGENCE
         </h2>
 
         {/* Short description. Replace with your own pitch. */}
         <p className="mt-12 max-w-lg font-mono text-sm text-muted-foreground leading-relaxed text-justify">
-          This is the template where you need to tinker around, change texts as per your project. Problems, solution, project review video, MVP (at least 4), revenue model if any, credits, then add a feedback form. Fix errors for extra points.
-        </p>
+         CampusFix is an AI-assisted issue management system for colleges.
+         Students report problems using QR codes or quick forms.
+         Our system automatically categorizes, prioritizes, and routes issues,
+         while admins monitor everything through a smart analytics dashboard.
+          </p>
 
         {/* Buttons: #signals scrolls to the Problems section on the same page; /lean-canvas is another route. */}
         <div className="mt-16 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-4 sm:gap-8">

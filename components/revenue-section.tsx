@@ -14,21 +14,21 @@ gsap.registerPlugin(ScrollTrigger)
 
 /** Your revenue ideas. Each item becomes one card in the horizontal scroll. */
 const revenueModels = [
-  {
-    title: "Project-Based Commission",
-    description: "The platform earns a commission from the project enrollment fee paid by learners.",
+{
+    title: "Institution Subscription",
+    description: "Colleges pay an annual SaaS fee to use the CampusFix platform.",
   },
   {
-    title: "Pro Subscription (AI-Powered Features)",
-    description: "Users can upgrade to a premium plan to access AI-assisted learning tools, code insights, and progress analytics.",
+    title: "Premium AI Analytics",
+    description: "Advanced insights, trends, and predictive maintenance reports as a paid tier.",
   },
   {
-    title: "Paid Mentorship Support",
-    description: "Learners can opt for additional one-on-one or on-demand mentor assistance for specific technical challenges.",
+    title: "Custom Integrations",
+    description: "ERP/college system integrations and on-premise deployments for enterprises.",
   },
   {
-    title: "Micro-Revenue Streams",
-    description: "Small-value earnings generated through add-ons such as certifications, advanced project access, and premium learning tools.",
+    title: "Maintenance Optimization",
+    description: "Reduced downtime and operational costs save institutions more than the subscription fee.",
   },
 ]
 

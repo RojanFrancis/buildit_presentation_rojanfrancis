@@ -15,33 +15,28 @@ gsap.registerPlugin(ScrollTrigger)
 const signals = [
   {
     date: "",
-    title: "Learning Without Doing",
-    note: "Students watch hours of tutorials but freeze the moment they have to build something on their own.",
+    title: "Manual Complaint Process",
+    note: "Students rely on WhatsApp or word of mouth to report issues.",
   },
   {
     date: "",
-    title: "Tutorial Hell Is the New Degree",
-    note: "Most learners collect courses instead of skills, mistaking progress for productivity.",
+    title: "No Visibility",
+    note: "There is no real-time tracking of complaint status.",
   },
   {
     date: "",
-    title: "Resumes Lie, Code Doesn't",
-    note: "Anyone can write \"proficient in X,\" but very few can actually prove it.",
+    title: "Slow Resolution",
+    note: "Maintenance teams struggle to prioritize urgent tasks."
   },
   {
     date: "",
-    title: "Mentorship Is Either Missing or Useless",
-    note: "Students either get no guidance or get spoon-fed without real learning.",
-  },
+  title: "No Data Insights",
+  note: "Colleges cannot analyze trends or recurring problems."
+ },
   {
     date: "",
-    title: "Hiring Is a Guessing Game",
-    note: "Companies are forced to trust resumes and interviews instead of real work.",
-  },
-  {
-    date: "",
-    title: "Talent Exists, Direction Doesn't",
-    note: "Capable students and graduates have skills—but no clear path to apply or showcase them.",
+    title: "Reactive Instead of Predictive",
+    note: "Issues are fixed only after complaints rather than prevented early.",
   },
 ]
 
